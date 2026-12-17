@@ -1,0 +1,33 @@
+[
+ {
+  "shape": "Scroll stage",
+  "theme": "custom",
+  "axes": "dark/grotesk-sans/chromatic-chartreuse",
+  "hero": "glass A over a curved tile screen behind the name",
+  "nav": "wordmark left, four mono links centre, one slot button right",
+  "footer": "name set huge, links in three columns",
+  "imagery": "the product rendered live, generated posters as slots",
+  "photos": [],
+  "entry": "blueprint loader then the glass reveal",
+  "fingerprint": "glass-A-test-bench",
+  "sections": [
+   "kv",
+   "works",
+   "about",
+   "vision",
+   "stack",
+   "contact",
+   "footer"
+  ],
+  "signature": "the glass A built from the initial",
+  "waived": [
+   "64",
+   "67",
+   "7b",
+   "22"
+  ],
+  "prompt": "reverse-engineer alche.studio for Adam Stolarski, QA portfolio",
+  "date": "2026-12-17",
+  "mode": "build"
+ }
+]

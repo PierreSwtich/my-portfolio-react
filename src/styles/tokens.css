@@ -1,0 +1,40 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.5rem, 4.5vw + 1rem, 5rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --text-statement: clamp(1.5rem, 4vmin, 3.25rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); --ease-slot: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms; --dur-section: 500ms;
+  --color-error: oklch(62% 0.2 27); --color-success: oklch(72% 0.17 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* the dark ground of the hero, the works and the stack */
+  --color-paper: oklch(0% 0 0);
+  --color-paper-2: oklch(14% 0.008 260);
+  --color-paper-3: oklch(22% 0.008 260);
+  --color-ink: oklch(100% 0 0);
+  --color-ink-2: oklch(80% 0 0);
+  --color-muted: oklch(62% 0 0);
+  --color-rule: oklch(42% 0 0);
+  /* the paper of the about and vision sections */
+  --color-light: oklch(92% 0.006 220);
+  --color-light-ink: oklch(0% 0 0);
+  --color-light-muted: oklch(50% 0.006 220);
+  --color-light-rule: oklch(78% 0.006 220);
+  /* one accent: the chartreuse chip, as in a test report's "passed" */
+  --color-accent: oklch(93% 0.23 118);
+  --color-accent-ink: oklch(0% 0 0);
+  --color-focus: oklch(93% 0.23 118);
+  --color-scrim: oklch(0% 0 0 / 0.5);
+  --color-ink-10: oklch(100% 0 0 / 0.1); --color-ink-50: oklch(100% 0 0 / 0.5); --color-ink-55: oklch(100% 0 0 / 0.55); --color-ink-60: oklch(100% 0 0 / 0.6); --color-ink-80: oklch(100% 0 0 / 0.8);
+  --color-footer-glow: oklch(22% 0.03 250);
+
+  --font-display: "Barlow", "Barlow Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Barlow", "Barlow Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --radius-card: 0; --radius-chip: 0.3em; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.01em; --tracking-mono: 0.1em; --tracking-mono-s: 0.04em;
+  --header-h: 96px;
+}
